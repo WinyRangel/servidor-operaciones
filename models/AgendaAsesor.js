@@ -7,15 +7,11 @@ const AgendaAsesorSchema = new mongoose.Schema({
   coordinacion: { type: String, required: true },
   semana: { type: String, required: true },
   fecha: { type: Date, required: true },
-  objetivo: { type: String, default: '' },
-  firma: { type: String, default: '' },
-
   // Campos de actividad individual (NO array)
   hora: { type: String, required: true },
   domicilio: { type: String, default: '' },
   actividad: { type: String, default: '' },
   codigo: { type: String, default: '' },
-  acordeObjetivo: { type: Boolean, default: false },
 
   // Campos adicionales
   resultado: { type: String, trim: true },
