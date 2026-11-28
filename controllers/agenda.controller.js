@@ -28,7 +28,7 @@ const Agenda = require ('../models/Agenda');
   const obtenerAgendas1 = async (req, res) => {
     try {
       const page = parseInt(req.query.page) || 1;
-      const limit = parseInt(req.query.limit) || 315;
+      const limit = parseInt(req.query.limit) || 40000;
       const skip = (page - 1) * limit;
 
       // Construir objeto de búsqueda basado en los filtros
